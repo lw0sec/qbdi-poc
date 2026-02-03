@@ -1,0 +1,1 @@
+RUSTFLAGS="-C linker=arm-linux-gnueabihf-gcc -L/tmp/usr/lib -L/tmp/usr/lib/arm-linux-gnueabihf" cargo build --lib --target=armv7-unknown-linux-gnueabihf
